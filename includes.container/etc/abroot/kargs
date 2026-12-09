@@ -1,0 +1,1 @@
+quiet splash bgrt_disable $vt_handoff lockdown=integrity lsm=integrity,lockdown,bpf kexec_load_disabled=1 iommu.passthrough=0
