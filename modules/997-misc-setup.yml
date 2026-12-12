@@ -8,3 +8,4 @@ commands:
   - ln -s /usr/lib/systemd/system/fix-gdm-permissions.service /etc/systemd/system/multi-user.target.wants/
   # gnome-software-setup
   - rm /usr/lib/*/gnome-software/plugins-*/libgs_plugin_packagekit.so
+
