@@ -1,0 +1,10 @@
+#!/bin/sh
+
+cat << EOF
+set theme=($root)/grub/themes/vanilla/theme.txt
+set gfxpayload=keep
+
+terminal_output gfxterm
+insmod gfxterm_background
+background_color "#222226"
+EOF
