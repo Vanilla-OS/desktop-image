@@ -85,7 +85,6 @@ stages:
       - modules/121-disable-ssh-daemon.yml
       - modules/130-plymouth.yml
       - modules/131-plymouth-theme-vanilla.yml
-      - modules/132-grub-theme-vanilla.yml
       - modules/140-password.yml
       - modules/160-utilities.yml
       - modules/170-gnome-software-vso-plugin.yml
