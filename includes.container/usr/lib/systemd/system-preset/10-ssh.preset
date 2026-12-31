@@ -1,0 +1,2 @@
+disable ssh.service
+disable ssh.socket
